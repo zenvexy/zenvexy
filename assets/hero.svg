@@ -1,96 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Enzo Toniato</title>
-  <desc id="desc">A developer's chronicle. Full-stack developer in training. Build, fail, learn, respawn. A golden sword rests in an animated bonfire, surrounded by an orbital seal.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#14120e"/><stop offset=".55" stop-color="#0d0c0a"/><stop offset="1" stop-color="#1c160f"/>
-    </linearGradient>
-    <radialGradient id="aura">
-      <stop stop-color="#d7af62" stop-opacity=".15"/><stop offset=".65" stop-color="#d7af62" stop-opacity=".04"/><stop offset="1" stop-color="#d7af62" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="blade" x1="942" y1="158" x2="961" y2="309" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#eee6d3"/><stop offset=".56" stop-color="#b7a889"/><stop offset="1" stop-color="#f08a4b"/>
-    </linearGradient>
-    <linearGradient id="flame" x1="950" y1="252" x2="950" y2="335" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#d7af62"/><stop offset=".55" stop-color="#f08a4b"/><stop offset="1" stop-color="#f08a4b" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" stroke="#d7af62" stroke-opacity=".035"/>
-    </pattern>
-    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="9"/>
-    </filter>
-    <style>
-      .mono { font-family: 'Courier New', monospace; }
-      .serif { font-family: Georgia, 'Times New Roman', serif; }
-      .orbit { transform-origin: 954px 222px; animation: orbit 100s linear infinite; }
-      .glow { animation: breathe 5s ease-in-out infinite; }
-      .ember { animation: rise 6s ease-in-out infinite; opacity: .6; }
-      .ember-b { animation-delay: -2s; animation-duration: 7s; }
-      .ember-c { animation-delay: -4s; animation-duration: 5s; }
-      .signal { animation: signal 3s ease-in-out infinite; }
-      @keyframes orbit { to { transform: rotate(360deg); } }
-      @keyframes breathe { 0%,100% { opacity: .45; } 50% { opacity: .85; } }
-      @keyframes rise { 0% { transform: translate(0, 10px); opacity: 0; } 25% { opacity: .8; } 100% { transform: translate(12px, -70px); opacity: 0; } }
-      @keyframes signal { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .orbit,.glow,.ember,.signal { animation: none; } }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Enzo Toniato — Code with purpose.</title>
+  <desc id="desc">A Japanese-inspired monochrome composition. Japan Daisuki and Kanzuri lettering beside a circular flow of white flames and drifting smoke. Full-stack developer in training.</desc>
+  <!-- Japan Daisuki + Kanzuri, outlined from Assets/fonts for portable rendering. -->
+  <defs><style>.smoke-orbit{transform-origin:0px 0px;animation:smoke-orbit 42s linear infinite}.flame-breathe{transform-origin:0px 0px;animation:flame-breathe 5s ease-in-out infinite}.ash-drift{animation:ash-drift 6s ease-in-out infinite}@keyframes smoke-orbit{to{transform:rotate(360deg)}}@keyframes flame-breathe{0%,100%{opacity:.82;transform:scale(.985)}50%{opacity:1;transform:scale(1.015)}}@keyframes ash-drift{0%,100%{opacity:.25;transform:translateY(1px)}50%{opacity:.8;transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.smoke-orbit,.flame-breathe,.ash-drift{animation:none}}</style></defs>
 
-  <rect width="1200" height="460" rx="12" fill="url(#background)"/>
-  <rect width="1200" height="460" rx="12" fill="url(#grid)"/>
-  <rect x="12.5" y="12.5" width="1175" height="435" rx="6" stroke="#30291e"/>
-  <path d="M12 46V12H46M1154 12H1188V46M12 414V448H46M1154 448H1188V414" stroke="#d7af62" stroke-opacity=".55"/>
+  <rect width="1200" height="450" fill="#101010"/>
+  <rect x="16.5" y="16.5" width="1167" height="417" stroke="#353535"/>
+  <path d="M16 53V16H53M1147 16H1184V53M16 397V434H53M1147 434H1184V397" stroke="#f1f0eb" stroke-opacity=".7"/>
+  <text x="64" y="58" fill="#aaa9a3" font-family="'Courier New',monospace" font-size="12" letter-spacing="2" >ENZO TONIATO / DEVELOPMENT</text>
+  <path d="M64 80H1136" stroke="#353535"/>
+  <g role="img" aria-label="ENZO" data-font="Japan Daisuki" transform="translate(60.8740234375 203) scale(1)"><path d="M79.92 0L79.92-13.08L52.18-13.08C47.80-13.08 43.74-14.16 40.05-16.31C36.31-18.41 33.33-21.26 31.10-24.82C28.82-28.37 27.55-32.37 27.29-36.88L74.90-36.88L74.90-49.58L27.23-49.58L27.23-71.41L79.92-71.41L79.92-84.49L4.13-84.49L4.13-71.41L14.22-71.41L14.22-49.58L4.32-49.58L4.32-36.88L14.22-36.88C14.54-29.96 16.44-23.74 19.87-18.22C23.30-12.70 27.87-8.25 33.52-4.95C39.17-1.65 45.39 0 52.18 0ZM93.44 17.90L98.71 14.09C100.17 13.14 101.56 12.06 103.02 10.73C108.93 5.40 111.85-1.84 111.85-11.04L111.85-71.41L116.61-71.41L158.56-21.33L158.56 0L171.64 0L171.64-84.49L158.95-84.49L158.56-41.51L122.57-84.49L88.23-84.49L88.23-71.41L98.83-71.41L98.83-11.04C98.83-8.19 98.52-5.84 97.88-4.13C97.18-2.41 96.29-0.95 95.21 0.19C94.07 1.33 92.74 2.41 91.28 3.43L85.95 7.17ZM253.65 0L253.65-13.08L197.98-13.08L217.79-36.25C220.83-34.15 223.44-31.55 225.53-28.56L227.06-26.66L236.77-34.72L235.56-36.25C234.23-38.02 232.77-39.74 231.31-41.39C229.79-42.97 228.01-44.50 226.04-45.96L249.78-73.70L249.78-84.42L183.51-84.42L183.51-71.41L230.67-71.41L213.66-51.48C211.12-52.11 208.71-52.50 206.49-52.69C204.20-52.81 201.86-52.88 199.44-52.88L195.06-52.88L195.06-40.18L200.21-40.18L203.95-40.12L179.89-11.93L179.89 0ZM308.62-35.67L308.62-48.43L291.99-48.75L291.99-35.67ZM338.71 0L338.71-84.49L261.90-84.49L261.90 0ZM325.70-13.08L274.92-13.08L274.92-71.41L325.70-71.41Z" fill="#f1f0eb"/></g>
+  <g role="img" aria-label="TONIATO" data-font="Kanzuri" transform="translate(63.26 315) scale(1)"><path d="M5.22-66.12L1.74-81.20L70.18-81.20L66.70-66.12L44.08-66.12L44.08-24.82Q44.08-19.26 42.51-14.67Q40.95-10.09 38.05-6.84Q35.15-3.60 31.26-1.80Q27.38 0 22.62 0L22.62 0L22.62-15.08Q25.29-15.08 26.56-17.75Q27.84-20.42 27.84-24.82L27.84-24.82L27.84-66.12L5.22-66.12ZM76.56 0L76.56-81.20L142.68-81.20L142.68 0L76.56 0ZM126.44-66.12L92.80-66.12L92.80-15.08L126.44-15.08L126.44-66.12ZM207.64-42.92L207.64-81.20L223.88-81.20L223.88 0L207.64 0Q207.64-3.94 206.02-10.38Q204.39-16.82 201.84-24.19Q199.29-31.55 195.98-39.03Q192.68-46.52 189.31-52.55Q185.95-58.58 182.87-62.35Q179.80-66.12 177.48-66.12L177.48-66.12L177.48 0L161.24 0L161.24-66.12L151.96-66.12L148.48-81.20L179.80-81.20Q183.51-81.20 186.99-78.71Q190.47-76.21 193.55-72.33Q196.62-68.44 199.23-63.80Q201.84-59.16 203.70-54.87Q205.55-50.58 206.60-47.33Q207.64-44.08 207.64-42.92L207.64-42.92ZM234.32-66.12L230.84-81.20L272.60-81.20L269.12-66.12L259.84-66.12L259.84-15.08L269.12-15.08L272.60 0L230.84 0L234.32-15.08L243.60-15.08L243.60-66.12L234.32-66.12ZM291.16-76.79L291.16-81.20L307.40-81.20L307.40-78.65L309.26-78.88Q312.39-79.23 315.40-79.23L315.40-79.23Q324.68-79.23 332.51-76.04Q340.34-72.85 345.85-66.58Q351.36-60.32 353.86-51.10Q356.35-41.88 354.73-29.81L354.73-29.81Q354.50-28.30 353.92-25.29Q353.34-22.27 351.89-18.21Q350.44-14.15 348-9.11Q345.56-4.06 341.50 1.51L341.50 1.51L329.67-7.77Q334.08-13.92 336.05-19.43Q338.02-24.94 338.95-29L338.95-29L307.40-29L307.40 0L291.16 0L291.16-29L284.20-29L280.72-44.08L291.16-44.08L291.16-61.48L281.88-60.32L278.40-75.40L291.16-76.79ZM309.26-63.80L309.26-63.80L307.40-63.57L307.40-44.08L340.23-44.08Q339.65-48.95 337.50-52.72Q335.36-56.49 331.93-58.99Q328.51-61.48 324.05-62.81Q319.58-64.15 314.48-64.15L314.48-64.15Q311.92-64.15 309.26-63.80ZM353.68-66.12L350.20-81.20L418.64-81.20L415.16-66.12L392.54-66.12L392.54-24.82Q392.54-19.26 390.98-14.67Q389.41-10.09 386.51-6.84Q383.61-3.60 379.73-1.80Q375.84 0 371.08 0L371.08 0L371.08-15.08Q373.75-15.08 375.03-17.75Q376.30-20.42 376.30-24.82L376.30-24.82L376.30-66.12L353.68-66.12ZM425.02 0L425.02-81.20L491.14-81.20L491.14 0L425.02 0ZM474.90-66.12L441.26-66.12L441.26-15.08L474.90-15.08L474.90-66.12Z" fill="#f1f0eb"/></g>
+  <path d="M67 350H105" stroke="#f1f0eb" stroke-width="2"/>
+  <g role="img" aria-label="CODE WITH PURPOSE." data-font="Japan Daisuki" transform="translate(123.20654296875 359) scale(1)"><path d="M16.54 0L16.54-2.51L10.00-2.51C9.12-2.51 8.31-2.73 7.59-3.17C6.87-3.60 6.29-4.19 5.86-4.92C5.42-5.64 5.20-6.45 5.20-7.34L5.20-13.73L16.22-13.73L16.22-16.25L0.79-16.25L0.79-13.73L2.70-13.73L2.70-7.34C2.70-5.98 3.03-4.76 3.69-3.65C4.35-2.54 5.22-1.66 6.34-1.00C7.45-0.33 8.67 0 10.00 0ZM27.11-6.86L27.11-9.31L23.91-9.38L23.91-6.86ZM32.90 0L32.90-16.25L18.13-16.25L18.13 0ZM30.40-2.51L20.63-2.51L20.63-13.73L30.40-13.73ZM42.80 0C44.14 0 45.36-0.33 46.47-1.00C47.57-1.66 48.45-2.54 49.11-3.65C49.77-4.76 50.10-5.98 50.10-7.34L50.10-16.25L34.48-16.25L34.48-13.73L36.52-13.73L36.52 0L39.03 0L39.03-13.73L47.60-13.73L47.60-7.34C47.60-6.45 47.38-5.64 46.95-4.92C46.51-4.19 45.92-3.60 45.20-3.17C44.48-2.73 43.68-2.51 42.80-2.51L40.12-2.51L40.12 0ZM66.26 0L66.26-2.51L60.93-2.51C60.08-2.51 59.30-2.72 58.59-3.14C57.87-3.54 57.30-4.09 56.87-4.77C56.43-5.46 56.19-6.23 56.14-7.09L65.30-7.09L65.30-9.53L56.13-9.53L56.13-13.73L66.26-13.73L66.26-16.25L51.68-16.25L51.68-13.73L53.63-13.73L53.63-9.53L51.72-9.53L51.72-7.09L53.63-7.09C53.69-5.76 54.05-4.57 54.71-3.50C55.37-2.44 56.25-1.59 57.34-0.95C58.42-0.32 59.62 0 60.93 0ZM95.90 0L95.90-16.25L93.40-16.25L93.40-2.51L92.20-2.51C91.32-2.51 90.52-2.73 89.79-3.17C89.06-3.60 88.48-4.19 88.05-4.92C87.62-5.64 87.40-6.45 87.40-7.34L87.40-15.95L84.90-15.95L84.90-7.34C84.90-6.45 84.68-5.64 84.25-4.92C83.81-4.19 83.23-3.60 82.51-3.17C81.79-2.73 80.98-2.51 80.10-2.51L78.89-2.51L78.89-16.25L76.39-16.25L76.39 0L80.10 0C81.32 0 82.46-0.29 83.52-0.87C84.58-1.44 85.45-2.22 86.15-3.23C86.84-2.22 87.72-1.44 88.78-0.87C89.84-0.29 90.98 0 92.20 0ZM107.56 0L107.56-2.51L103.77-2.51L103.77-13.73L107.56-13.73L107.56-16.25L97.49-16.25L97.49-13.73L101.27-13.73L101.27-2.51L97.49-2.51L97.49 0ZM118.49 0L118.49-13.73L124.38-13.73L124.38-16.25L111.68-16.25L108.29-12.19L110.19-10.58L112.84-13.73L115.98-13.73L115.98 0ZM140.98 0L140.98-16.25L138.48-16.25L138.48-9.53L130.32-9.53L130.32-16.25L127.82-16.25L127.82-9.53L125.78-9.53L125.78-7.09L127.82-7.09L127.82 0L130.32 0L130.32-7.09L138.48-7.09L138.48 0ZM155.65 0L155.65-5.52L160.29-5.52C161.28-5.52 162.17-5.76 162.99-6.25C163.79-6.73 164.44-7.37 164.92-8.19C165.39-9.01 165.64-9.90 165.64-10.89L165.64-16.25L151.11-16.25L151.11-13.73L153.15-13.73L153.15-8.03L151.11-8.03L151.11-5.52L153.15-5.52L153.15 0ZM160.29-8.03L155.65-8.03L155.65-13.73L163.13-13.73L163.13-10.89C163.13-10.11 162.85-9.44 162.30-8.87C161.74-8.31 161.07-8.03 160.29-8.03ZM184.11 0L184.11-2.51L182.46-2.51L182.46-16.25L179.96-16.25L179.96-2.51L171.37-2.51L171.37-16.25L168.87-16.25L168.87-2.51L167.22-2.51L167.22-0.07ZM200.73 0L200.73-2.61L200.05-2.61C199.01-2.61 198.10-2.94 197.30-3.59C196.50-4.24 195.96-5.07 195.70-6.08C197.02-6.31 198.11-6.93 198.95-7.92C199.79-8.91 200.22-10.06 200.22-11.38L200.22-16.25L185.69-16.25L185.69-13.73L187.73-13.73L187.73-8.53L185.69-8.53L185.69-6.02L187.73-6.02L187.73 0L190.23 0L190.23-6.02L193.08-6.02C193.26-4.86 193.69-3.83 194.35-2.93C195.00-2.03 195.83-1.32 196.81-0.79C197.80-0.27 198.89 0 200.05 0ZM194.87-8.53L190.23-8.53L190.23-13.73L197.72-13.73L197.72-11.38C197.72-10.60 197.44-9.92 196.89-9.38C196.33-8.81 195.65-8.53 194.87-8.53ZM206.86 0L206.86-5.52L211.50-5.52C212.49-5.52 213.38-5.76 214.20-6.25C215.00-6.73 215.65-7.37 216.13-8.19C216.60-9.01 216.85-9.90 216.85-10.89L216.85-16.25L202.32-16.25L202.32-13.73L204.36-13.73L204.36-8.03L202.32-8.03L202.32-5.52L204.36-5.52L204.36 0ZM211.50-8.03L206.86-8.03L206.86-13.73L214.34-13.73L214.34-10.89C214.34-10.11 214.06-9.44 213.51-8.87C212.95-8.31 212.28-8.03 211.50-8.03ZM227.42-6.86L227.42-9.31L224.22-9.38L224.22-6.86ZM233.20 0L233.20-16.25L218.43-16.25L218.43 0ZM230.70-2.51L220.94-2.51L220.94-13.73L230.70-13.73ZM246.48 0C247.45 0 248.27-0.34 248.95-1.04C249.63-1.72 249.98-2.55 249.98-3.52L249.98-9.53L239.93-9.53C240.14-10.02 240.25-10.53 240.25-11.08L240.25-13.72L249.39-13.72L249.39-16.24L240.25-16.24L240.25-17.42L237.72-17.42L237.72-11.02C237.72-10.62 237.57-10.27 237.29-9.97C237.00-9.68 236.65-9.53 236.24-9.53L234.83-9.53L234.83-7.09L247.46-7.09L247.46-3.52C247.46-3.25 247.36-3.02 247.18-2.82C246.98-2.62 246.75-2.53 246.48-2.53L234.79-2.53L234.79 0ZM266.14 0L266.14-2.51L260.80-2.51C259.96-2.51 259.18-2.72 258.47-3.14C257.75-3.54 257.18-4.09 256.75-4.77C256.31-5.46 256.07-6.23 256.02-7.09L265.17-7.09L265.17-9.53L256.01-9.53L256.01-13.73L266.14-13.73L266.14-16.25L251.56-16.25L251.56-13.73L253.50-13.73L253.50-9.53L251.60-9.53L251.60-7.09L253.50-7.09C253.56-5.76 253.93-4.57 254.59-3.50C255.25-2.44 256.13-1.59 257.21-0.95C258.30-0.32 259.50 0 260.80 0ZM270.52 0L270.52-2.31L267.72-2.38L267.72 0Z" fill="#f1f0eb"/></g>
+  <path d="M761 112V362" stroke="#353535"/>
+  <path d="M755 112H767M755 362H767" stroke="#aaa9a3"/>
+  <g data-artwork="smoke-and-flames" transform="translate(956 223) scale(1.05)"><g class="smoke-orbit" fill="#aaa9a3"><path d="M-70-98C-17-140 62-110 92-62C125-16 112 50 78 80C103 41 108 8 91-17C81-32 66-33 66-48C68-32 91-32 103-7C100-41 77-73 49-89C9-113-30-111-70-98Z" opacity=".38"/><path d="M-106-25C-127 34-97 100-38 119C-3 131 52 120 76 93C34 118-18 110-45 90C-76 67-88 42-82 18C-103 38-98 69-75 92C-106 75-120 22-106-25Z" opacity=".24"/><g fill="none" stroke="#f1f0eb" stroke-linecap="round"><path d="M-112 29C-135-24-108-87-69-109C-28-133 26-132 59-109" stroke-width="1.4" opacity=".38"/><path d="M-82-107C-55-130-16-136 18-126M108-59C136-12 123 55 87 89M78 101C43 128 2 130-33 119" stroke-width=".8" opacity=".5"/><path d="M91 66C112 32 105 7 91-3C79-11 80-25 88-29" stroke-width="2.2" opacity=".55"/></g></g><g class="flame-breathe" fill="#f1f0eb"><path d="M-95 49C-126-8-100-75-52-94C-20-109 1-94 24-106C14-86-6-80-28-75C-72-66-91-22-72 18C-68-3-55-11-51-14C-57 18-41 34-26 45C-51 43-66 35-74 27C-69 58-39 82-8 84C21 86 46 70 58 53C45 84 13 107-22 105C-49 103-72 87-82 65C-83 78-78 89-70 100C-91 87-102 68-106 44Z"/><path d="M90-56C119-18 116 17 98 43C103 15 98 0 85-11C88 15 72 39 53 45C63 21 61 3 47-11C40-19 39-32 42-43C48-24 61-18 64-2C75-35 62-57 38-69C62-69 80-56 87-39C88-48 86-57 80-66Z"/><path d="M-37-108C-19-127 13-120 29-130C23-113 12-108-4-108C-19-109-24-113-37-108Z" opacity=".8"/></g><g fill="none" stroke="#101010" stroke-linecap="round" stroke-width="1.4" opacity=".75"><path d="M-95 10C-108-37-73-85-38-86M-58 72C-31 99 9 102 36 84M94-20C98-4 94 11 88 20"/></g><g class="ash-drift" fill="#f1f0eb"><path d="m-93-84 4-8 1 6-4 7Zm132-24 4-9 1 7-4 7Zm77 140 4-7-1 9-4 4Z" opacity=".7"/></g></g>
+  <path d="M64 388H1136" stroke="#353535"/>
+  <circle cx="69" cy="413" r="3" fill="#f1f0eb"/>
+  <text x="83" y="417" fill="#aaa9a3" font-family="'Courier New',monospace" font-size="11" letter-spacing="2" >FULL-STACK DEVELOPER IN TRAINING</text>
+  <text x="1136" y="417" fill="#aaa9a3" font-family="'Courier New',monospace" font-size="11" letter-spacing="2" text-anchor="end">WEB / MOBILE / API</text>
 
-  <text x="66" y="61" class="mono" font-size="14" letter-spacing="3" fill="#b3a68e">THE DEVELOPER'S CHRONICLE</text>
-  <path d="M811 56H989" stroke="#30291e"/>
-  <path d="m805 52 4 4-4 4-4-4Z" fill="#d7af62"/>
-  <text x="1134" y="61" text-anchor="end" class="mono" font-size="13" letter-spacing="2" fill="#a39882">VOL. 001</text>
-  <path d="M66 85H1134" stroke="#30291e"/>
-
-  <text x="70" y="149" class="mono" font-size="18" letter-spacing="5" fill="#d7af62">ENZO TONIATO</text>
-  <text x="60" y="267" class="serif" font-size="76" letter-spacing="1" fill="#eee6d3">ENZOTONIATO</text>
-  <path d="M69 292H119" stroke="#d7af62" stroke-width="2"/>
-  <text x="138" y="298" class="mono" font-size="18" letter-spacing="1.5" fill="#c8bda6">BUILD. FAIL. LEARN. RESPAWN.</text>
-
-  <circle cx="75" cy="351" r="4" fill="#d7af62" class="signal"/>
-  <text x="92" y="356" class="mono" font-size="14" letter-spacing="1" fill="#a39882">FULL-STACK DEVELOPER IN TRAINING</text>
-
-  <circle cx="954" cy="222" r="181" fill="url(#aura)" class="glow"/>
-  <circle cx="954" cy="222" r="137" stroke="#d7af62" stroke-opacity=".18"/>
-  <circle cx="954" cy="222" r="126" stroke="#d7af62" stroke-opacity=".1"/>
-  <g class="orbit" stroke="#d7af62">
-    <circle cx="954" cy="222" r="147" stroke-opacity=".32" stroke-dasharray="1 12"/>
-    <path d="m954 71 5 8-5 8-5-8ZM1105 222l-8 5-8-5 8-5ZM954 373l-5-8 5-8 5 8ZM803 222l8-5 8 5-8 5Z" fill="#17130e" stroke-opacity=".65"/>
-    <path d="M851 119l7 7M1050 318l7 7M851 325l7-7M1050 126l7-7" stroke-opacity=".6"/>
-  </g>
-  <path d="M954 98V116M954 333V348M830 222H848M1060 222H1078" stroke="#d7af62" stroke-opacity=".35"/>
-  <path d="m883 295 71-160 71 160Z" stroke="#d7af62" stroke-opacity=".11"/>
-  <path d="M873 311H1035" stroke="#d7af62" stroke-opacity=".2"/>
-
-  <ellipse cx="954" cy="311" rx="39" ry="17" fill="#f08a4b" opacity=".35" filter="url(#soft-glow)" class="glow"/>
-  <path d="M932 327c-28-29 11-40 9-68 18 16 7 32 16 39 17-10 7-27 14-40 4 23 28 44 7 69" fill="url(#flame)" opacity=".7" class="glow"/>
-  <path d="M947 176h14l-2 116-5 22-5-22Z" fill="url(#blade)"/>
-  <path d="M954 180V299" stroke="#fff5da" stroke-opacity=".55"/>
-  <path d="M950 133h8v38h-8Z" fill="#665236" stroke="#d7af62"/>
-  <path d="m949 140 10 4m-10 4 10 4m-10 4 10 4m-10 4 10 4" stroke="#d7af62" stroke-opacity=".65"/>
-  <path d="m954 120 7 7-7 8-7-8Z" fill="#d7af62"/>
-  <path d="m925 171 29 4 29-4-4 9-25 1-25-1Z" fill="#d7af62"/>
-  <path d="m922 325 60-8m-54-2 53 14m-42 5 33-3" stroke="#a37c44" stroke-width="4" stroke-linecap="round"/>
-  <path d="m935 321 16-7 21 7" stroke="#f0b765" stroke-width="2" stroke-linecap="round"/>
-  <g fill="#f0b765">
-    <circle cx="931" cy="279" r="2" class="ember"/>
-    <circle cx="976" cy="291" r="1.5" class="ember ember-b"/>
-    <circle cx="958" cy="267" r="2" class="ember ember-c"/>
-    <circle cx="921" cy="310" r="1.5" class="ember ember-c"/>
-    <circle cx="989" cy="318" r="1" class="ember"/>
-  </g>
-
-  <path d="M66 390H1134" stroke="#30291e"/>
-  <g class="mono" font-size="12" letter-spacing="2" fill="#a39882">
-    <text x="68" y="422"><tspan fill="#d7af62">01</tspan> / MOBILE</text>
-    <text x="261" y="422"><tspan fill="#d7af62">02</tspan> / FRONTEND</text>
-    <text x="480" y="422"><tspan fill="#d7af62">03</tspan> / BACKEND</text>
-    <text x="1134" y="422" text-anchor="end" fill="#d7af62">THE NEXT CHECKPOINT AWAITS</text>
-  </g>
 </svg>
